@@ -1656,11 +1656,17 @@ button[onclick*="closeAnswer"]:active{
 
     gap:10px;
 
+    align-items:center;
+
 }
 
 .chatInputRow input{
 
     flex:1;
+
+    width:100%;
+
+    min-width:0;
 
 }
 

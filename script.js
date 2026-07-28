@@ -1883,12 +1883,7 @@ function renderFakeAI(){
     input.className="passwordInput";
     input.placeholder="type your message...";
 
-    const send=document.createElement("button");
-    send.className="primaryButton";
-    send.innerText="Send";
-
     inputRow.appendChild(input);
-    inputRow.appendChild(send);
 
     wrapper.appendChild(inputRow);
 
@@ -1949,7 +1944,7 @@ function hideTyping(){
     }
 
 }
-send.onclick=()=>{
+function sendMessage(){
 
     const text=input.value.trim();
 
@@ -1960,7 +1955,7 @@ send.onclick=()=>{
     input.value="";
 
     input.disabled=true;
-    send.disabled=true;
+    
 
     showTyping();
 
@@ -2002,7 +1997,7 @@ send.onclick=()=>{
         }
 
         input.disabled=false;
-        send.disabled=false;
+        
 
         input.focus();
 
@@ -2013,9 +2008,14 @@ input.addEventListener("keydown",e=>{
 
     if(e.key==="Enter"){
 
-        send.click();
+        sendMessage();
 
     }
+
+});
+input.addEventListener("blur",()=>{
+
+    window.scrollTo(0,0);
 
 });
 }
