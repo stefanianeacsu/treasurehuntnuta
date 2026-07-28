@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <title>Treasure Hunt</title>
+
+    <meta
+        name="theme-color"
+        content="#13161b">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+<div id="backgroundBlur"></div>
+
+<div id="sidebar">
+
+    <div class="logo">
+
+        treasure hunt
+
+    </div>
+
+    <div id="progressWrapper">
+
+        <div class="progressTitle">
+
+            progress
+
+        </div>
+
+        <div class="progressBar">
+
+            <div id="progressFill"></div>
+
+        </div>
+
+        <div id="progressText">
+
+            0 / 28 completed
+
+        </div>
+
+    </div>
+
+    <div id="stepsMenu">
+
+    </div>
+
+    <button id="resetButton">
+
+        reset progress
+
+    </button>
+
+</div>
+
+<div id="menuButton">
+
+☰
+
+</div>
+
+<div id="pageContainer">
+
+    <div id="page">
+
+    </div>
+
+</div>
+
+<div
+    id="hintOverlay"
+    class="overlay hidden">
+
+    <div class="popup">
+
+        <div class="popupTitle">
+
+            hint
+
+        </div>
+
+        <div
+            id="hintText"
+            class="popupText">
+
+        </div>
+
+        <button
+    id="showAnswerButton"
+    class="primaryButton">
+
+    answer
+
+<button
+    id="closeHintButton"
+    class="hintButton">
+
+    close
+
+</button>
+
+    </div>
+
+</div>
+
+<div
+    id="answerOverlay"
+    class="overlay hidden">
+
+    <div class="popup">
+
+        <div class="popupTitle">
+
+            answer
+
+        </div>
+
+        <div
+            id="answerText"
+            class="popupText">
+
+        </div>
+
+        <button
+    id="closeAnswerButton"
+    class="hintButton">
+
+    close
+
+</button>
+
+    </div>
+
+</div>
+
+<div
+    id="correctToast">
+
+    correct
+
+</div>
+
+<script src="config.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
